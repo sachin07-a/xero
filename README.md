@@ -5,8 +5,8 @@
   <p>Habits · Coding · Focus · Consistency</p>
   <p>
     <a href="https://xero-evh.pages.dev"><img alt="Open Xero" src="https://img.shields.io/badge/Open_Xero-168458?style=for-the-badge&logo=cloudflare&logoColor=white" /></a>
-    <a href="Xero-Windows.exe"><img alt="Windows" src="https://img.shields.io/badge/Windows-202124?style=for-the-badge&logo=windows&logoColor=white" /></a>
-    <a href="Xero-Android.apk"><img alt="Android" src="https://img.shields.io/badge/Android-202124?style=for-the-badge&logo=android&logoColor=white" /></a>
+    <a href="https://github.com/sachin07-a/xero/releases/latest/download/Xero-Windows.exe"><img alt="Windows" src="https://img.shields.io/badge/Windows-202124?style=for-the-badge&logo=windows&logoColor=white" /></a>
+    <a href="https://github.com/sachin07-a/xero/releases/latest/download/Xero-Android.apk"><img alt="Android" src="https://img.shields.io/badge/Android-202124?style=for-the-badge&logo=android&logoColor=white" /></a>
   </p>
   <p>
     <img alt="React" src="https://img.shields.io/badge/React-19-202124?logo=react&logoColor=61DAFB" />
@@ -37,11 +37,11 @@ Xero is a private, cross-platform habit and coding tracker built around a compac
 | Platform | Application | Requirements |
 | :--- | :--- | :--- |
 | **Web** | [Launch Xero](https://xero-evh.pages.dev) | Modern browser |
-| **Windows** | [Xero-Windows.exe](Xero-Windows.exe) | Windows 10/11 x64 and WebView2 |
-| **Android** | [Xero-Android.apk](Xero-Android.apk) | Android 8.0+ |
-| **Source** | [Xero-Source.zip](Xero-Source.zip) | Node.js 22+ for development |
+| **Windows** | [Xero-Windows.exe](https://github.com/sachin07-a/xero/releases/latest/download/Xero-Windows.exe) | Windows 10/11 x64 and WebView2 |
+| **Android** | [Xero-Android.apk](https://github.com/sachin07-a/xero/releases/latest/download/Xero-Android.apk) | Android 8.0+ |
+| **Source** | [Xero-Source.zip](https://github.com/sachin07-a/xero/releases/latest/download/Xero-Source.zip) | Node.js 22+ for development |
 
-Open an installer file in the repository and use GitHub's download action. The Windows build is a portable, unsigned executable; the Android build is locally signed for testing. Neither is a browser extension. Both use the hosted React interface in a standalone OS WebView.
+Click the application link above to download the latest release asset directly. If the GitHub mobile app does not handle the download, open the link in a browser signed into your GitHub account. [Browse release assets](https://github.com/sachin07-a/xero/releases/latest). The Windows build is a portable, unsigned executable; the Android build is locally signed for testing. Neither is a browser extension. Both use the hosted React interface in a standalone OS WebView.
 
 ## Architecture
 
@@ -77,7 +77,7 @@ Initial sign-in requires an internet connection. Offline caching behavior depend
 
 ## Development
 
-Download and extract [Xero-Source.zip](Xero-Source.zip), then run from the extracted project root:
+Download and extract [Xero-Source.zip](https://github.com/sachin07-a/xero/releases/latest/download/Xero-Source.zip), then run from the extracted project root:
 
 ```bash
 npm ci
