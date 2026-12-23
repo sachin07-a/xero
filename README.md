@@ -9,7 +9,7 @@
 A personal habit, coding and focus tracker that turns everyday effort into measurable progress.
 
 [![Live app](https://img.shields.io/badge/Live_app-Open_Xero-232323?style=for-the-badge)](https://xero-evh.pages.dev/)
-[![Release](https://img.shields.io/badge/Release-v1.2.1-26846E?style=for-the-badge)](https://github.com/sachin07-a/xero/releases/tag/v1.2.1)
+[![Release](https://img.shields.io/badge/Release-v1.2.2-26846E?style=for-the-badge)](https://github.com/sachin07-a/xero/releases/tag/v1.2.2)
 
 [Windows](https://github.com/sachin07-a/xero/releases/latest/download/Xero-Windows.exe) · [Android](https://github.com/sachin07-a/xero/releases/latest/download/Xero-Android.apk) · [macOS](https://github.com/sachin07-a/xero/releases/latest/download/Xero-macOS.dmg)
 
@@ -17,7 +17,7 @@ A personal habit, coding and focus tracker that turns everyday effort into measu
 ![Vite](https://img.shields.io/badge/Vite-6-202124?logo=vite)
 ![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-202124?logo=supabase)
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-202124?logo=cloudflare)
-![Tests](https://img.shields.io/badge/Tests-20_passing-26846E)
+![Tests](https://img.shields.io/badge/Tests-24_passing-26846E)
 
 [Overview](#overview) · [Screenshots](#screenshots) · [Components](#components) · [Downloads](#downloads) · [Tech stack](#tech-stack) · [Development](#development)
 
@@ -42,7 +42,7 @@ XERO brings habit tracking, programming practice, study planning and focus sessi
 
 ### Today — dashboard
 
-The daily view combines the coding tracker, color-coded habit matrix, annual consistency heatmap, streaks, Pomodoro timer, session history, study and coding charts, notes and monthly targets.
+The daily view combines the coding tracker, color-coded habit matrix, annual consistency heatmap, streaks, Pomodoro timer, session history, study and coding charts, notes, monthly targets and a two-person leaderboard.
 
 ![XERO Today dashboard with habit matrix, coding tracker and focus timer](./dashboard-today.webp)
 
@@ -70,7 +70,8 @@ Explore annual habit and coding heatmaps, category-level habit balance, and stre
 | **Streak master** | Current and best streaks, weekly activity and the next milestone. |
 | **Study & code hours** | Weekly comparison of study and coding hours. |
 | **Pomodoro** | Choose Study or Coding and enter 1–1,440 minutes. Pause, resume or reset the timer. Completed sessions count toward the selected activity. |
-| **Recent sessions** | Study and coding history. Earlier focus sessions count toward Study. |
+| **Recent sessions** | The newest sessions fit inside a compact card. When the card fills up, **More** opens the full history without expanding the dashboard row. |
+| **Leaderboard** | Compare completed Study and Coding timer minutes for today, this week or all time. Current habit streak breaks ties. Manual coding entries are excluded. |
 | **Quick notes** | Create, edit and organize personal notes. |
 | **Monthly targets** | Adjustable coding-time and problem-solving goals. |
 | **Weekly planner** | Time-slot scheduling, session editing, weekly rhythm and goal tracking. |
@@ -82,7 +83,7 @@ Navigation: **Today · Week · Month · Year · Notes**. The original dashboard 
 
 ## Downloads
 
-Android and Windows are on v1.2.1. The macOS download remains at v1.2.0. The native clients open the hosted XERO interface inside an operating-system WebView, without browser chrome.
+Android and Windows are on v1.2.2. The macOS download remains at v1.2.0. The native clients open the hosted XERO interface inside an operating-system WebView, without browser chrome.
 
 | Platform | Download | Requirements |
 | :--- | :--- | :--- |
@@ -139,7 +140,7 @@ flowchart TD
 - Habit records, completion history, coding logs, notes, planner entries and completed focus sessions use the existing cloud backend.
 - Edits synchronize while the app is open; remote changes are checked periodically.
 - Active focus countdowns remain device-local. Completed sessions sync.
-- Public sign-up is disabled; each account has its own isolated records.
+- Public sign-up is disabled. The leaderboard shares only usernames, focus totals and current streaks between the two accounts. Notes, individual sessions and habit details stay private.
 - An internet connection is needed for initial sign-in. Offline behavior varies by WebView and cache availability.
 
 ## Development
@@ -181,7 +182,7 @@ The Cloudflare Pages project builds from the main branch: it extracts the source
 - [x] Responsive layout and light/dark modes
 - [x] Supabase authentication and cloud synchronization
 - [x] Windows EXE, Android APK and universal macOS DMG
-- [x] 20 automated web, timer and sync tests passed
+- [x] 24 automated web, timer, leaderboard and sync tests passed
 - [x] GitHub-to-Cloudflare deployment configured
 - [x] macOS build and release publishing verified
 - [ ] Physical-device and full cross-device acceptance testing
