@@ -9,7 +9,7 @@
 A personal habit, coding and focus tracker that turns everyday effort into measurable progress.
 
 [![Live app](https://img.shields.io/badge/Live_app-Open_Xero-232323?style=for-the-badge)](https://xero-evh.pages.dev/)
-[![Release](https://img.shields.io/badge/Release-v1.2.0-26846E?style=for-the-badge)](https://github.com/sachin07-a/xero/releases/tag/v1.2.0)
+[![Release](https://img.shields.io/badge/Release-v1.2.1-26846E?style=for-the-badge)](https://github.com/sachin07-a/xero/releases/tag/v1.2.1)
 
 [Windows](https://github.com/sachin07-a/xero/releases/latest/download/Xero-Windows.exe) · [Android](https://github.com/sachin07-a/xero/releases/latest/download/Xero-Android.apk) · [macOS](https://github.com/sachin07-a/xero/releases/latest/download/Xero-macOS.dmg)
 
@@ -17,7 +17,7 @@ A personal habit, coding and focus tracker that turns everyday effort into measu
 ![Vite](https://img.shields.io/badge/Vite-6-202124?logo=vite)
 ![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-202124?logo=supabase)
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-202124?logo=cloudflare)
-![Tests](https://img.shields.io/badge/Tests-16_passing-26846E)
+![Tests](https://img.shields.io/badge/Tests-20_passing-26846E)
 
 [Overview](#overview) · [Screenshots](#screenshots) · [Components](#components) · [Downloads](#downloads) · [Tech stack](#tech-stack) · [Development](#development)
 
@@ -34,7 +34,7 @@ XERO brings habit tracking, programming practice, study planning and focus sessi
 | Build consistent habits | Check off daily routines, review completion percentages and maintain streaks. |
 | Improve coding skills | Record DSA problems by difficulty, coding time and Git commits. |
 | Plan study time | Schedule study and coding sessions using the weekly planner. |
-| Stay focused | Run a configurable Pomodoro timer and review completed focus sessions. |
+| Stay focused | Choose Study or Coding, set the timer in minutes and review each activity separately. |
 | Reflect on progress | Review weekly charts, monthly goals, annual heatmaps and habit balance. |
 | Capture ideas | Save quick notes and access them from the Notes view. |
 
@@ -62,15 +62,15 @@ Explore annual habit and coding heatmaps, category-level habit balance, and stre
 
 | Component | Available functionality |
 | :--- | :--- |
-| **Mini statistics bar** | Streak, habits completed, problems solved, commits, focus time and coding time. |
+| **Mini statistics bar** | Streak, habits completed, problems solved, commits, study time and coding time. |
 | **Daily habits** | Custom habits, categories, schedules, checkboxes, progress indicators and per-habit streaks. |
 | **Habit matrix** | Color-coded monthly completion grid with category filters and date navigation. |
 | **Annual consistency** | GitHub-style heatmap for habits or coding activity. |
 | **Coding tracker** | Easy, medium and hard problem counts; coding minutes and manually logged commits. |
 | **Streak master** | Current and best streaks, weekly activity and the next milestone. |
-| **Study & code hours** | Weekly comparison of focus and coding activity. |
-| **Pomodoro** | Configurable timer, pause/resume, reset and completed focus logging. |
-| **Recent sessions** | History of recorded focus and coding sessions. |
+| **Study & code hours** | Weekly comparison of study and coding hours. |
+| **Pomodoro** | Choose Study or Coding and enter 1–1,440 minutes. Pause, resume or reset the timer. Completed sessions count toward the selected activity. |
+| **Recent sessions** | Study and coding history. Earlier focus sessions count toward Study. |
 | **Quick notes** | Create, edit and organize personal notes. |
 | **Monthly targets** | Adjustable coding-time and problem-solving goals. |
 | **Weekly planner** | Time-slot scheduling, session editing, weekly rhythm and goal tracking. |
@@ -82,7 +82,7 @@ Navigation: **Today · Week · Month · Year · Notes**. The original dashboard 
 
 ## Downloads
 
-Choose the application for your device. The native clients open the hosted XERO interface inside an operating-system WebView, without browser chrome.
+Android and Windows are on v1.2.1. The macOS download remains at v1.2.0. The native clients open the hosted XERO interface inside an operating-system WebView, without browser chrome.
 
 | Platform | Download | Requirements |
 | :--- | :--- | :--- |
@@ -181,7 +181,7 @@ The Cloudflare Pages project builds from the main branch: it extracts the source
 - [x] Responsive layout and light/dark modes
 - [x] Supabase authentication and cloud synchronization
 - [x] Windows EXE, Android APK and universal macOS DMG
-- [x] 16 automated web/model/sync tests passed
+- [x] 20 automated web, timer and sync tests passed
 - [x] GitHub-to-Cloudflare deployment configured
 - [x] macOS build and release publishing verified
 - [ ] Physical-device and full cross-device acceptance testing
