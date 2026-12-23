@@ -1,0 +1,22 @@
+name: Build Xero for macOS
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract native source
+        run: unzip -q Xero-Source.zip -d xero-build
+      - name: Build universal macOS DMG
+        run: bash xero-build/native/macos/build.sh "$GITHUB_WORKSPACE/macos-dist"
+      - name: Upload DMG
+        uses: actions/upload-artifact@v4
+        with:
+          name: Xero-macOS
+          path: macos-dist/Xero-macOS.dmg
+          if-no-files-found: error
+          retention-days: 14
