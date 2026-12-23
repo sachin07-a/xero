@@ -1,83 +1,150 @@
 <div align="center">
-  <img src="https://xero-evh.pages.dev/icon-192.png" width="76" alt="Xero app icon" />
-  <h1>XERO</h1>
-  <p><strong>Your daily practice, in one place.</strong></p>
-  <p>Habits · Coding · Focus · Consistency</p>
-  <p>
-    <a href="https://xero-evh.pages.dev"><img alt="Open Xero" src="https://img.shields.io/badge/Open_Xero-168458?style=for-the-badge&logo=cloudflare&logoColor=white" /></a>
-    <a href="https://github.com/sachin07-a/xero/releases/latest/download/Xero-Windows.exe"><img alt="Windows" src="https://img.shields.io/badge/Windows-202124?style=for-the-badge&logo=windows&logoColor=white" /></a>
-    <a href="https://github.com/sachin07-a/xero/releases/latest/download/Xero-Android.apk"><img alt="Android" src="https://img.shields.io/badge/Android-202124?style=for-the-badge&logo=android&logoColor=white" /></a>
-  </p>
-  <p>
-    <img alt="React" src="https://img.shields.io/badge/React-19-202124?logo=react&logoColor=61DAFB" />
-    <img alt="Supabase" src="https://img.shields.io/badge/Supabase-PostgreSQL-168458?logo=supabase&logoColor=white" />
-    <img alt="Tests" src="https://img.shields.io/badge/Tests-15%20passed-168458" />
-  </p>
-  <p><a href="#features">Features</a> · <a href="#downloads">Downloads</a> · <a href="#architecture">Architecture</a> · <a href="#development">Development</a></p>
+
+<img src="https://xero-evh.pages.dev/icon-192.png" alt="XERO logo" width="80" />
+
+# XERO
+
+**Your daily practice. One workspace.**
+
+A personal habit, coding and focus tracker that turns everyday effort into measurable progress.
+
+[![Live app](https://img.shields.io/badge/Live_app-Open_Xero-232323?style=for-the-badge)](https://xero-evh.pages.dev/)
+[![Release](https://img.shields.io/badge/Release-v1.2.0-26846E?style=for-the-badge)](https://github.com/sachin07-a/xero/releases/tag/v1.2.0)
+
+[Windows](https://github.com/sachin07-a/xero/releases/latest/download/Xero-Windows.exe) · [Android](https://github.com/sachin07-a/xero/releases/latest/download/Xero-Android.apk) · [macOS](https://github.com/sachin07-a/xero/releases/latest/download/Xero-macOS.dmg)
+
+![React](https://img.shields.io/badge/React-19-202124?logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-6-202124?logo=vite)
+![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-202124?logo=supabase)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-202124?logo=cloudflare)
+![Tests](https://img.shields.io/badge/Tests-16_passing-26846E)
+
+[Overview](#overview) · [Screenshots](#screenshots) · [Components](#components) · [Downloads](#downloads) · [Tech stack](#tech-stack) · [Development](#development)
+
 </div>
 
 ---
 
 ## Overview
 
-Xero is a private, cross-platform habit and coding tracker built around a compact dashboard. Record your progress, see what you completed, and build consistency without maintaining separate records on your phone and PC.
+XERO brings habit tracking, programming practice, study planning and focus sessions into a compact, responsive dashboard. Use the same account across the web, Android, Windows and macOS, with records synchronized through Supabase. The interface uses charcoal glass-style cards, rounded controls, color-coded habits and a true-black dark theme.
 
-## Features
-
-| Everyday habits | Coding & focus |
+| Use XERO to | How it helps |
 | :--- | :--- |
-| Daily habit checklist and custom schedules | Coding session and problem-solving log |
-| Completion percentage and progress ring | Coding time, problems and commits |
-| Current and longest streaks | Monthly coding targets |
-| Monthly and annual activity heatmaps | Pomodoro focus timer and session history |
-| Notes, customized dashboard and dark theme | Weekly progress and consistency analytics |
+| Build consistent habits | Check off daily routines, review completion percentages and maintain streaks. |
+| Improve coding skills | Record DSA problems by difficulty, coding time and Git commits. |
+| Plan study time | Schedule study and coding sessions using the weekly planner. |
+| Stay focused | Run a configurable Pomodoro timer and review completed focus sessions. |
+| Reflect on progress | Review weekly charts, monthly goals, annual heatmaps and habit balance. |
+| Capture ideas | Save quick notes and access them from the Notes view. |
+
+## Screenshots
+
+### Today — dashboard
+
+The daily view combines the coding tracker, color-coded habit matrix, annual consistency heatmap, streaks, Pomodoro timer, session history, study and coding charts, notes and monthly targets.
+
+![XERO Today dashboard with habit matrix, coding tracker and focus timer](./dashboard-today.webp)
+
+### Week — planner
+
+Schedule sessions in a seven-day calendar, review completed activity across the week, and track weekly goal progress. Planned sessions do not automatically count as completed work.
+
+![XERO weekly planner with calendar, rhythm and weekly goals](./dashboard-week.webp)
+
+### Year — overview
+
+Explore annual habit and coding heatmaps, category-level habit balance, and streak milestones.
+
+![XERO year overview showing consistency heatmap and habit balance](./dashboard-year.webp)
+
+## Components
+
+| Component | Available functionality |
+| :--- | :--- |
+| **Mini statistics bar** | Streak, habits completed, problems solved, commits, focus time and coding time. |
+| **Daily habits** | Custom habits, categories, schedules, checkboxes, progress indicators and per-habit streaks. |
+| **Habit matrix** | Color-coded monthly completion grid with category filters and date navigation. |
+| **Annual consistency** | GitHub-style heatmap for habits or coding activity. |
+| **Coding tracker** | Easy, medium and hard problem counts; coding minutes and manually logged commits. |
+| **Streak master** | Current and best streaks, weekly activity and the next milestone. |
+| **Study & code hours** | Weekly comparison of focus and coding activity. |
+| **Pomodoro** | Configurable timer, pause/resume, reset and completed focus logging. |
+| **Recent sessions** | History of recorded focus and coding sessions. |
+| **Quick notes** | Create, edit and organize personal notes. |
+| **Monthly targets** | Adjustable coding-time and problem-solving goals. |
+| **Weekly planner** | Time-slot scheduling, session editing, weekly rhythm and goal tracking. |
+| **Monthly overview** | Calendar-based activity and monthly progress. |
+| **Year overview** | Annual heatmap, category balance radar and milestone statistics. |
+| **Settings** | Theme, dashboard widgets, backup/import and account synchronization. |
+
+Navigation: **Today · Week · Month · Year · Notes**. The original dashboard remains intact.
 
 ## Downloads
 
-| Platform | Application | Requirements |
+Choose the application for your device. The native clients open the hosted XERO interface inside an operating-system WebView, without browser chrome.
+
+| Platform | Download | Requirements |
 | :--- | :--- | :--- |
-| **Web** | [Launch Xero](https://xero-evh.pages.dev) | Modern browser |
-| **Windows** | [Xero-Windows.exe](https://github.com/sachin07-a/xero/releases/latest/download/Xero-Windows.exe) | Windows 10/11 x64 and WebView2 |
-| **Android** | [Xero-Android.apk](https://github.com/sachin07-a/xero/releases/latest/download/Xero-Android.apk) | Android 8.0+ |
-| **Source** | [Xero-Source.zip](https://github.com/sachin07-a/xero/releases/latest/download/Xero-Source.zip) | Node.js 22+ for development |
+| Web | [Launch XERO](https://xero-evh.pages.dev/) | Modern browser |
+| Windows | [Xero-Windows.exe](https://github.com/sachin07-a/xero/releases/latest/download/Xero-Windows.exe) | Windows 10/11 x64, WebView2 Runtime |
+| Android | [Xero-Android.apk](https://github.com/sachin07-a/xero/releases/latest/download/Xero-Android.apk) | Android 8.0+ |
+| macOS | [Xero-macOS.dmg](https://github.com/sachin07-a/xero/releases/latest/download/Xero-macOS.dmg) | macOS 12+, Intel or Apple Silicon |
+| Source | [Current source archive](./Xero-Source.zip) | Node.js 22+ for web development |
 
-Click the application link above to download the latest release asset directly. If the GitHub mobile app does not handle the download, open the link in a browser signed into your GitHub account. [Browse release assets](https://github.com/sachin07-a/xero/releases/latest). The Windows build is a portable, unsigned executable; the Android build is locally signed for testing. Neither is a browser extension. Both use the hosted React interface in a standalone OS WebView.
+**Installation**
+- **Windows:** Close the old app and replace the portable EXE.
+- **Android:** Install the APK over the previous version. The original test signing certificate is retained.
+- **macOS:** Open the DMG and drag Xero into Applications.
 
-## Architecture
+The repository is private; sign into GitHub to download release assets. Windows is unsigned, Android is locally test-signed and macOS is ad-hoc signed but not Apple-notarized. Physical-device installation and end-to-end synchronization still need verification.
 
+[Browse all release assets](https://github.com/sachin07-a/xero/releases/latest)
+
+## Tech stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| Frontend | React 19, JavaScript, HTML, custom CSS |
+| Build tooling | Vite 6, npm, Node.js |
+| Icons & visualization | Lucide React, CSS progress bars, SVG and HTML heatmaps |
+| Database | Supabase PostgreSQL |
+| Authentication | Supabase Auth, restricted accounts, row-level security |
+| Synchronization | Supabase JavaScript client, local persistence and periodic remote checks |
+| Hosting | Cloudflare Pages |
+| Windows | Go, Microsoft Edge WebView2 |
+| Android | Java, Android SDK, Android WebView |
+| macOS | Swift, AppKit, WKWebView, Xcode tools |
+| Automation | GitHub Actions for macOS packaging; GitHub-to-Cloudflare deployment |
+| Testing | Node.js built-in test runner |
+
+### Architecture
 
 ```mermaid
-flowchart LR
-    W[Windows App] --> UI[React Dashboard]
-    A[Android App] --> UI
-    B[Web Browser] --> UI
-    UI --> H[Cloudflare Pages]
-    UI <-->|Auth + sync| S[Supabase]
-    S --> DB[(PostgreSQL + RLS)]
+flowchart TD
+    W[Windows · WebView2] --> UI[React dashboard]
+    A[Android · WebView] --> UI
+    M[macOS · WKWebView] --> UI
+    B[Web browser] --> UI
+    UI -->|Hosted on| CF[Cloudflare Pages]
+    UI <-->|Auth and sync| SB[Supabase]
+    SB --> DB[(PostgreSQL + RLS)]
+    G[GitHub main] -->|Automatic deployment| CF
+    G -->|GitHub Actions| D[macOS DMG]
 ```
 
-| Layer | Technology |
-| :--- | :--- |
-| Interface | React 19 · Vite · CSS · Lucide |
-| Hosting | Cloudflare Pages |
-| Authentication | Supabase Auth · two authorized accounts |
-| Database | PostgreSQL · row-level security |
-| Desktop | Go · Microsoft WebView2 |
-| Mobile | Java · Android WebView |
+### Cross-device synchronization
 
-### Cross-device sync
-
-- Sign in with the same approved Xero user ID on Windows, Android and web.
-- Habit records, completion history, coding logs, notes and saved focus sessions share the same backend.
-- Local edits synchronize automatically while the app is open; remote changes are checked periodically.
-- An active focus timer stays on the current device. Completed sessions synchronize.
-- Public sign-up is disabled, and each account's data is isolated by database policies.
-
-Initial sign-in requires an internet connection. Offline caching behavior depends on the browser or native WebView.
+- Sign in using the same approved XERO account on each platform.
+- Habit records, completion history, coding logs, notes, planner entries and completed focus sessions use the existing cloud backend.
+- Edits synchronize while the app is open; remote changes are checked periodically.
+- Active focus countdowns remain device-local. Completed sessions sync.
+- Public sign-up is disabled; each account has its own isolated records.
+- An internet connection is needed for initial sign-in. Offline behavior varies by WebView and cache availability.
 
 ## Development
 
-Download and extract [Xero-Source.zip](https://github.com/sachin07-a/xero/releases/latest/download/Xero-Source.zip), then run from the extracted project root:
+Download the [current source archive](./Xero-Source.zip) and extract it.
 
 ```bash
 npm ci
@@ -85,29 +152,47 @@ npm test
 npm run dev
 ```
 
-Build the web application:
+Create the production build:
 
 ```bash
 npm run build
 ```
 
-Cloudflare Pages automatically deploys from the `main` branch. Its build extracts `Xero-Source.zip`, installs dependencies, runs the tests, and publishes the generated `xero-build/dist/` folder. To ship application changes, update the source archive and commit it to `main`. The source archive includes the web app, Supabase schema, tests, native shell source and build configurations for a future bundled release. See `native/README.md` inside the archive for native build instructions.
+### Source structure
+
+```text
+Xero-Source.zip
+├── src/                 React dashboard, period views, state and sync
+├── public/              Icons, web manifest, caching assets
+├── supabase/            Database schema and security policies
+├── tests/               Model and synchronization tests
+└── native/
+    ├── android/         Java WebView client
+    ├── windows/         Go WebView2 launcher
+    └── macos/           Swift AppKit/WKWebView launcher
+```
+
+The Cloudflare Pages project builds from the main branch: it extracts the source ZIP, installs dependencies, runs tests and publishes the Vite output. Native build instructions are in the archive's `native/README.md` and `native/macos/README.md`.
 
 ## Project status
 
-- [x] Responsive habit and coding dashboard
-- [x] Two-account authentication and Supabase policies
-- [x] Cloudflare Pages production deployment
-- [x] Windows executable and signed Android test APK
-- [x] 15 automated model and sync tests passed
-- [ ] Real-device installation and end-to-end sync testing
-- [x] Automated GitHub-to-Cloudflare deployment (verified)
-- [ ] Signed production Windows installer and Android release signing
+- [x] Habit, coding, focus and streak dashboard
+- [x] Week, month, year and notes views
+- [x] Responsive layout and light/dark modes
+- [x] Supabase authentication and cloud synchronization
+- [x] Windows EXE, Android APK and universal macOS DMG
+- [x] 16 automated web/model/sync tests passed
+- [x] GitHub-to-Cloudflare deployment configured
+- [x] macOS build and release publishing verified
+- [ ] Physical-device and full cross-device acceptance testing
+- [ ] Production signing/notarization
 
-> This is a private project. Keep account passwords, signing keys and Supabase service-role credentials out of source control.
+> XERO is a private project. Never commit account passwords, signing keys or Supabase service-role credentials.
 
 ---
 
 <div align="center">
-  <strong>XERO</strong> · Built for everyday consistency.
+
+**XERO** · Built for everyday consistency.
+
 </div>
