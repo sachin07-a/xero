@@ -1,0 +1,19 @@
+name: Publish verified macOS DMG
+on:
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Download successful macOS artifact
+        run: gh run download 51331161191 --repo "$GITHUB_REPOSITORY" --name Xero-macOS --dir macos-dist
+      - name: Publish DMG to existing release without replacing assets
+        run: |
+          test -s macos-dist/Xero-macOS.dmg
+          gh release upload v1.2.0 macos-dist/Xero-macOS.dmg --repo "$GITHUB_REPOSITORY"
