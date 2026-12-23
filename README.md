@@ -91,7 +91,7 @@ Build the web application:
 npm run build
 ```
 
-Deploy the generated `dist/` folder to Cloudflare Pages. The source archive includes the web app, Supabase schema, tests, native shell source and build configurations for a future bundled release. See `native/README.md` inside the archive for native build instructions.
+Cloudflare Pages automatically deploys from the `main` branch. Its build extracts `Xero-Source.zip`, installs dependencies, runs the tests, and publishes the generated `xero-build/dist/` folder. To ship application changes, update the source archive and commit it to `main`. The source archive includes the web app, Supabase schema, tests, native shell source and build configurations for a future bundled release. See `native/README.md` inside the archive for native build instructions.
 
 ## Project status
 
@@ -101,7 +101,7 @@ Deploy the generated `dist/` folder to Cloudflare Pages. The source archive incl
 - [x] Windows executable and signed Android test APK
 - [x] 15 automated model and sync tests passed
 - [ ] Real-device installation and end-to-end sync testing
-- [ ] Automated GitHub-to-Cloudflare deployment
+- [x] Automated GitHub-to-Cloudflare deployment (verified)
 - [ ] Signed production Windows installer and Android release signing
 
 > This is a private project. Keep account passwords, signing keys and Supabase service-role credentials out of source control.
